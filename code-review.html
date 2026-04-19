@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Review</title>
+  
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; margin: 0; background: #f7f7fb; color: #222; }
+    header { background: #2f3b52; color: white; padding: 28px 20px; text-align: center; }
+    nav { background: #ffffff; border-bottom: 1px solid #ddd; padding: 12px 20px; text-align: center; }
+    nav a { margin: 0 12px; color: #2f3b52; text-decoration: none; font-weight: 600; }
+    main { max-width: 980px; margin: 30px auto; background: white; padding: 34px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); }
+    h1, h2, h3 { color: #2f3b52; }
+    p, li { line-height: 1.8; }
+    .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 24px; }
+    .card { border: 1px solid #ddd; border-radius: 10px; padding: 18px; background: #fafafa; }
+    .placeholder { border: 2px dashed #999; padding: 18px; background: #fafafa; }
+    footer { text-align: center; color: #666; padding: 24px; font-size: 0.95rem; }
+  </style>
+
+</head>
+<body>
+  <header><h1>Code Review</h1></header>
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="self-assessment.html">Professional Self-Assessment</a>
+    <a href="code-review.html">Code Review</a>
+    <a href="software-design.html">Software Design</a>
+    <a href="algorithms.html">Algorithms</a>
+    <a href="databases.html">Databases</a>
+  </nav>
+
+  <main>
+    <h2>Overview</h2>
+    <p>
+      This section documents the review of my original CS 360 weight tracker artifact. The original version included
+      key interface screens such as login, home, and SMS settings, but much of the application logic was incomplete
+      and several features were still placeholders.
+    </p>
+
+    <h2>Focus of the Review</h2>
+    <ul>
+      <li>Identifying incomplete or placeholder functionality</li>
+      <li>Evaluating the original user flow and application structure</li>
+      <li>Reviewing opportunities to improve modularity and maintainability</li>
+      <li>Identifying missing validation, database support, and session handling</li>
+      <li>Establishing a clear direction for the milestone enhancements</li>
+    </ul>
+
+    <h2>How the Review Informed My Enhancements</h2>
+    <p>
+      The code review directly informed the later milestone work. It highlighted the need for a working database layer,
+      better separation of responsibilities, stronger validation, and more consistent user feedback. These findings led
+      to the introduction of helper classes, model classes, improved data processing, and a more complete and reliable
+      user experience in the enhanced version.
+    </p>
+
+    <h2>Video</h2>
+    <div class="placeholder">
+      Replace this section with your code review video link or embedded video before submitting.
+      <br><br>
+      Example: https://www.youtube.com/your-video-link
+    </div>
+  </main>
+</body>
+</html>
